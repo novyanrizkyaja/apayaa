@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Kamu, Semangat Terus!</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg-glow"></div>
+<div class="floaters" id="floaters"></div>
+
+<!-- progress dots -->
+<nav class="dots" id="dots">
+  <span class="dot active" data-target="0"></span>
+  <span class="dot" data-target="1"></span>
+  <span class="dot" data-target="2"></span>
+  <span class="dot" data-target="3"></span>
+  <span class="dot" data-target="4"></span>
+</nav>
+
+<main id="scroller">
+
+  <!-- SECTION 0: AMPLOP -->
+  <section class="panel" id="panel-0">
+    <div class="eyebrow">Untuk —</div>
+    <h1 class="name-slot" data-editable="nama-penerima">abel</h1>
+    <div class="envelope" id="envelope">
+      <div class="envelope-back"></div>
+      <div class="envelope-letter"></div>
+      <div class="envelope-flap"></div>
+      <div class="wax-seal">✦</div>
+    </div>
+    <p class="hint" id="envelope-hint">Ketuk amplopnya untuk membuka ✨</p>
+  </section>
+
+  <!-- SECTION 1: BUKU CATATAN SEMANGAT -->
+  <section class="panel" id="panel-1">
+    <h2 class="title">Buku Catatan Semangat</h2>
+    <p class="subtitle">Ketuk gemboknya untuk membacanya</p>
+
+    <div class="book-stage">
+      <div class="book" id="book">
+        <div class="book-cover">
+          <div class="book-title">Untukmu,<br>Pejuang ptln &amp; Kuliah</div>
+          <div class="lock" id="lock">🔒</div>
+          <div class="book-hint">Tap untuk membuka</div>
+        </div>
+        <div class="book-page">
+          <p class="page-kicker">Untuk <span class="name-slot" data-editable="nama-penerima-2">abel</span>,</p>
+          <p class="page-body" data-editable="isi-surat">
+            Aku tahu kamu lagi bingung masuk univ — tapi coba flashback lagi waktu masi di sekolah ada tugas yang numpuk, deadline yang mepet,
+            dan hari-hari yang rasanya berat sendirian. Tapi coba lihat lagi ke belakang:
+            kamu udah sejauh ini, dan itu bukan kebetulan. Itu karena kamu emang kuat,
+            gigih, dan nggak gampang nyerah walau capek.
+            <br><br>
+            Setiap begadang ngerjain tugas, setiap revisi yang bikin pusing,
+            semua itu lagi membentuk kamu jadi versi yang lebih tangguh.
+            Jadi kalau hari ini terasa berat, ingat: kamu nggak harus sempurna,
+            kamu cuma harus terus melangkah.
+          </p>
+          <p class="page-sign">— Selalu mendukungmu 💛</p>
+        </div>
+      </div>
+    </div>
+    <button class="cta" data-next="2">Lanjut Baca Harapan <span>→</span></button>
+  </section>
+
+  <!-- SECTION 2: POTONG KUE SEMANGAT -->
+  <section class="panel" id="panel-2">
+    <h2 class="title">Rayakan Progresmu</h2>
+    <p class="subtitle">Geser pisaunya untuk merayakan setiap langkah kecilmu 🍰</p>
+
+    <div class="cake-stage">
+      <div class="cake" id="cake">
+        <div class="candle c1"><span class="flame"></span></div>
+        <div class="candle c2"><span class="flame"></span></div>
+        <div class="candle c3"><span class="flame"></span></div>
+        <div class="cake-layer top"></div>
+        <div class="cake-layer mid"></div>
+        <div class="cake-layer base"></div>
+        <div class="knife" id="knife">🔪</div>
+      </div>
+    </div>
+
+    <div class="slider-track" id="sliderTrack">
+      <div class="slider-fill" id="sliderFill"></div>
+      <span class="slider-label" id="sliderLabel">Geser untuk merayakan!</span>
+    </div>
+    <button class="cta hidden" id="toWishes" data-next="3">Buka Harapan untukmu <span>→</span></button>
+  </section>
+
+  <!-- SECTION 3: GELEMBUNG HARAPAN -->
+  <section class="panel" id="panel-3">
+    <h2 class="title">Gelembung Semangat</h2>
+    <p class="subtitle">Pecahkan gelembungnya satu per satu 🫧</p>
+
+    <div class="bubble-field" id="bubbleField"></div>
+
+    <div class="wish-card hidden" id="wishCard">
+      <div class="wish-icon">✨</div>
+      <p class="wish-text" id="wishText"></p>
+    </div>
+
+    <button class="cta hidden" id="toGift" data-next="4">Satu Kejutan Lagi <span>→</span></button>
+  </section>
+
+  <!-- SECTION 4: KOTAK HADIAH -->
+  <section class="panel" id="panel-4">
+    <h2 class="title">Satu Hal Lagi...</h2>
+    <p class="subtitle">Ketuk kotaknya untuk membuka pesan terakhir 🎁</p>
+
+    <div class="gift-stage">
+      <div class="gift" id="gift">
+        <div class="gift-lid"></div>
+        <div class="gift-box"></div>
+        <div class="gift-ribbon-v"></div>
+        <div class="gift-ribbon-h"></div>
+        <div class="gift-bow">🎀</div>
+      </div>
+    </div>
+
+    <div class="final-message hidden" id="finalMessage">
+      <p class="final-eyebrow">Semangat terus,</p>
+      <h2 class="final-name name-slot" data-editable="nama-penerima-3">abel</h2>
+      <p class="final-body" data-editable="pesan-akhir">
+        Kamu lebih kuat dari yang kamu kira, dan lebih dekat ke tujuan
+        daripada yang kamu sadari. Terus melangkah, ya. BTW kapan kapan main yu. Aku bangga sama kamu. 🎓💪
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<canvas id="confetti"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
